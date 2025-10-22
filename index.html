@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login & register form</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="box-login">
+            <form >
+                <h1>Login</h1>
+                <input type="text" placeholder="username" id="user-login" required >
+                <input type="password" placeholder="password" id="password-login"  required>
+                <a href="#" class="link">forget password?</a>
+                <button type="submit" class="btn" id="login" >login</button>
+                <p>or login with social platforms</p>
+                <div class="links">
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </form>
+        </div>
+         <div class="box-register">
+            <form >
+                <h1 class="register-title">Register</h1>
+                <input type="text" placeholder="username" id="user-register"  required>
+                <input type="email" placeholder="email" id="email-register" required>
+                <input type="password" placeholder="password" id="password-register" required>
+                <button type="submit" class="btn" id="register">register</button>
+                <p>or login with social platforms</p>
+                <div class="links">
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </form>
+        </div>
+        <div class="toggle-box">
+            <div class="toggle-div toggle-left">
+                <h1>hello,welcome!</h1>
+                <p>Don't have an account?</p>
+                <button class="btn toggle-btn register-btn">Register</button>
+            </div>
+            <div class="toggle-div toggle-right">
+                <h1>welcome Back!</h1>
+                <p>Already have an account?</p>
+                <button class="btn toggle-btn login-btn">login</button>
+            </div>
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
